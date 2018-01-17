@@ -5,7 +5,7 @@ That's it really just Welcome!
 Clicking the link above will take you through the various steps you need to accomplish to get started using GitHub.  The link will tell you what software you need to install and how to set up a GitHub account.
 
 [Account](https://github.com/John-Bayles/GitHub-Documentation/wiki/Account)<br>
-(Should possibly be filed under Getting Started)
+The above section details how to manage your profile and account settings.
 
 [Github](https://github.com/John-Bayles/GitHub-Documentation/wiki/Github)<br>
 The above link will take you through some of the basics when using GitHub.
