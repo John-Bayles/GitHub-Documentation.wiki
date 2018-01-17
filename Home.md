@@ -10,7 +10,6 @@ Clicking the link above will take you through the various steps you need to acco
 (Should possibly be filed under Getting Started)
 
 [Github](https://github.com/John-Bayles/GitHub-Documentation/wiki/Github)
-
 The above link will take you through some of the basics when using GitHub.
 
 [Github Desktop](https://github.com/John-Bayles/GitHub-Documentation/wiki/Github-Desktop)
