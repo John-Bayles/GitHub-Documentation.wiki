@@ -1,7 +1,7 @@
 Welcome to the GitHub-Documentation wiki!
 That's it really just Welcome!
 
-[Getting Started](https://github.com/John-Bayles/GitHub-Documentation/wiki/Getting-Started)<p>
+[Getting Started](https://github.com/John-Bayles/GitHub-Documentation/wiki/Getting-Started)&nbsp;
 Clicking the link above will take you through the various steps you need to accomplish to get started using GitHub.  The link will tell you what software you need to install and how to set up a GitHub account.
 
 [Account](https://github.com/John-Bayles/GitHub-Documentation/wiki/Account)<p>
